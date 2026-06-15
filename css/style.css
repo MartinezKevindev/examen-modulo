@@ -61,6 +61,9 @@ body{
     margin-bottom: 50px;
     height: 928px;
 }
+li{
+    margin-left: 20px;
+}
 select{
     width: 300px;
     background: linear-gradient(135deg, #ffffc4 0.000%, #ff6164 50.000%, #b00012 100.000%);
